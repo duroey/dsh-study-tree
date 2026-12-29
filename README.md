@@ -8,6 +8,8 @@
 
 这是独立的 DeepSeek Harness 社区插件，不隶属于 DeepSeek。
 
+[项目笔记](https://duroey.github.io/zh/dsh-study-tree/) · [作者主页](https://duroey.github.io/zh/)
+
 ![声音采集、采样与频率的真实会话演示](https://raw.githubusercontent.com/duroey/dsh-study-tree/main/docs/images/study-tree.png)
 
 ## 能做什么

@@ -8,6 +8,8 @@ Follow a side question without losing the main conversation. Select text in a co
 
 Independent community plugin for DeepSeek Harness. Not affiliated with DeepSeek.
 
+[Project notes](https://duroey.github.io/dsh-study-tree/) · [About the author](https://duroey.github.io/)
+
 ![Actual sound capture, sampling, and frequency session demo](https://raw.githubusercontent.com/duroey/dsh-study-tree/main/docs/images/study-tree.png)
 
 ## Features
